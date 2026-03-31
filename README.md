@@ -1,3 +1,4 @@
 # T3Track
+Official PyTorch implementation of "Trajectory-Aware Test-Time Training for Cross-Modal Object Tracking".
 
-Official Code of Trajectory-aware test-time training for cross-modal object tracking
+## System Requirements are the same as [OSTrack](https://github.com/botaoye/OSTrack)
